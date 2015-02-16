@@ -2,6 +2,8 @@
  This project proposes python library to
   * convert from pcpatch to numpy structured array (custom dtype)
   * convert a numpy structured array to one or several gdal rasters
+
+
 ##architecture
 the mainarchitecture is : 
  - a class to store pc_schema  and tools to parse xml to file it;
@@ -30,10 +32,12 @@ the mainarchitecture is :
  - automatic src transmission
  - automatic nodata creation
  - user defined function to create rasters
+
 ##limitation
  - a pixel value can only be determined from point with min_z in this pixel
  - need a way to easily transfer attributes without modification 
  - need a way to propagate scale and offset
+
 ##todo
  - vrt dataset from all output rasters
  - scale and offset
